@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atividade Rec Bimestral </title>
+<link rel="stylesheet" href="estilo.css"> </head>
+
+<body>
+<h1>Atividade de Soma, Media, Maior, Menor</h1>
+<section id="fnl"> </section>
+ 
+<script>
+     let numeros = [];
+        for (let i = 0; i < 5; i++) {
+        let numero = parseFloat(prompt(`Digite o ${i + 1} numero:`));
+            numeros.push(numero); }
+
+let soma = 0;
+for (let num of numeros) 
+{soma += num;}
+ 
+    let media = soma /5;
+ 
+    let maior = numeros[0];
+    let menor = numeros[0];
+    for (let num of numeros) {
+        if (num > maior) maior = num;
+        if (num < menor) menor = num;}
+ 
+
+        const section = document.getElementById('fnl');
+        section.innerHTML = 
+        `<p>Soma: ${soma}</p>
+         <p>Maior: ${maior}</p>
+         <p>Menor: ${menor}</p>
+         <p>Media: ${media.toFixed(2)}</p>`; </script>
+</body> 
+</html>
